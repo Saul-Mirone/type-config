@@ -23,7 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "commander": "^15.0.0",
-    "cross-spawn": "^7.0.0",
+    "cross-spawn": "^8.0.0",
     "inquirer": "^14.0.0"
   }
 }
