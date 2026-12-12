@@ -15,7 +15,7 @@ importers:
       inquirer: ^14.0.0
     dependencies:
       commander: 15.1.0
-      cross-spawn: 7.0.5
+      cross-spawn: 7.1.1
       inquirer: 14.3.1
 
   packages/easy:
@@ -256,8 +256,8 @@ packages:
     engines: {node: '>=22.12.0'}
     dev: false
 
-  /cross-spawn/7.0.5:
-    resolution: {integrity: sha512-ZVJrKKYunU38/76t0RMOulHOnUcbU9GbpWKAOZ0mhjr7CX6FVrH+4FrAapSOekrgFQ3f/8gwMEuIft0aKq6Hug==}
+  /cross-spawn/7.1.1:
+    resolution: {integrity: sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==}
     engines: {node: '>= 8'}
     dependencies:
       path-key: 3.1.1
